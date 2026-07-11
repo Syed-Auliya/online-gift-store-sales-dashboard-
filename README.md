@@ -1,4 +1,4 @@
-# Online Gift Store Sales Analysis Dashboard
+# Online Gift Store Sales Analysis Dashboard | Excel
 ## Project Overview
 
 This project analyzes sales performance, customer purchasing behavior, product popularity, and delivery efficiency for an online gift store using Microsoft Excel, Power Query, Power Pivot, and DAX.
