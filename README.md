@@ -1,101 +1,63 @@
-# Online Gift Store Sales Analysis Dashboard | Excel
-## Project Overview
+# 🎁 Online Gift Store Sales Analysis Dashboard
 
-This project analyzes sales performance, customer purchasing behavior, product popularity, and delivery efficiency for an online gift store using Microsoft Excel, Power Query, Power Pivot, and DAX.
+An interactive Excel dashboard that turns raw gift store orders into clear insights on sales, customers, products and delivery.
 
-The objective was to transform raw sales data into actionable business insights through data cleaning, modeling, KPI calculation, and interactive dashboard development.
-## Tools & Technologies
-Microsoft Excel
-Power Query
-Power Pivot
-DAX
-Pivot Tables
-Pivot Charts
-Timelines & Slicers
-## Key Performance Indicators (KPIs)
-Metric	Value
-Total Revenue	₹35,20,984
-Total Orders	1,000
-Average Order Value (AOV)	₹3,520.98
-Average Delivery Time	5.53 Days
-## Data Preparation & Modeling
-The dataset was cleaned and transformed using Power Query. Key preprocessing steps included:
-Data quality validation
-Data type corrections
-Month extraction
-Delivery time calculations
-Table merging and transformation
+![Dashboard Preview](dashboard.png)
 
-A Star Schema data model was built in Power Pivot by creating relationships between:
-Orders
-Customers
-Products
+## 📌 Objective
 
-This model enabled efficient KPI calculations and reporting using DAX.
+To find out what drives revenue, when customers buy, which products and cities perform best, and how long delivery takes.
 
-## Key Business Insights
-Category Performance
+## 📊 Key Metrics
 
-Colors generated the highest revenue, contributing over ₹10 Lakhs in sales.
-Soft Toys and Sweets also performed strongly.
+| Total Revenue | Total Orders | Average Order Value | Average Delivery Time |
+|:---:|:---:|:---:|:---:|
+| ₹35,20,984 | 1,000 | ₹3,520.98 | 5.53 days |
 
-Mugs generated comparatively lower revenue.
+## 🛠️ Tools Used
 
-Monthly Sales Trends:
-August was the highest-performing month, generating over ₹7.37 Lakhs in revenue.
-February and March also showed strong sales performance.
-Seasonal demand patterns were clearly visible throughout the year.
+| Tool | Purpose |
+|---|---|
+| **Power Query** | Data cleaning and transformation |
+| **Power Pivot** | Data modelling |
+| **DAX** | KPI calculations |
+| **Pivot Tables and Charts** | Analysis and visuals |
+| **Slicers and Timelines** | Interactive filtering |
 
-Occasion Analysis:
-Anniversary generated the highest revenue.
-Raksha Bandhan and Holi were the next best-performing occasions.
-Special occasions significantly influenced customer purchasing behavior.
+## ⚙️ Process
 
-Product Performance:
-Top revenue-generating products:
-Quia Gift
-Magnam Set
-Dolores Gift
-Harum Pack
-Deserunt Box
+1. **Cleaned** the data: checked quality and corrected data types.
+2. **Transformed** it: extracted months and calculated delivery time.
+3. **Modelled** it: built a star schema linking Orders, Customers and Products.
+4. **Analysed** it: created KPIs with DAX and summarised data with Pivot Tables.
+5. **Visualised** it: designed an interactive dashboard.
 
-These products contributed a substantial share of overall revenue.
+## 💡 Key Insights
 
-Geographic Analysis
-Cities with the highest order volumes included:
+- **Category:** Colors leads with over ₹10 lakh, followed by Soft Toys and Sweets. Mugs earns the least.
+- **Month:** August is the best month (about ₹7.37 lakh), with February close behind.
+- **Occasion:** Anniversary earns the most, followed by Raksha Bandhan.
+- **Products:** The top 5 are Magnam Set, Quia Gift, Dolores Gift, Harum Pack and Deserunt Box.
+- **Cities:** Imphal, Dhanbad, Kavali and Haridwar are the top four by orders.
+- **Delivery:** Order quantity and delivery time show almost no linear relationship (r ≈ 0.0035).
 
-Imphal
-Dhanbad
-Kavali
-Haridwar
-Bidhannagar
+## ✅ Recommendations
 
-These locations present opportunities for targeted marketing and customer engagement.
-Delivery Efficiency Analysis
+- Stock up and plan campaigns ahead of the February and August peaks.
+- Promote Colors, Soft Toys and Sweets, and consider bundling Mugs with them.
+- Test offers to lift sales in low months such as January.
+- Run targeted marketing in the top cities.
 
-A correlation analysis between order quantity and delivery time produced a value of:
-0.0035
-This indicates virtually no relationship between order size and delivery performance, suggesting that logistics operations remained efficient regardless of order volume.
+## 🚀 How to Use
 
-## Dashboard Features
-The interactive dashboard allows users to analyze:
-Revenue Performance
-Order Trends
-Category Analysis
-Occasion Analysis
-Product Performance
-City-wise Analysis
-Delivery Metrics
+1. Download the Excel workbook from this repository.
+2. Open it in Microsoft Excel for Windows.
+3. Go to the **Dashboard** sheet.
+4. Use the slicers and timelines to filter by occasion, order date or delivery date.
 
-## Interactive elements include:
+## 👤 Author
 
-Pivot Tables
-Pivot Charts
-Timelines
-Slicers
+**Syed Auliya Mohiddin**
+Aspiring Data Analyst
 
-These features enable dynamic exploration of business performance and support data-driven decision-making.
-August as top month
-Anniversary as top occasion
-Top 5 products from your pivot table
-Correlation ≈ 0.0035
+[GitHub](https://github.com/Syed-Auliya) · [LinkedIn](https://linkedin.com/in/syed-auliya)
