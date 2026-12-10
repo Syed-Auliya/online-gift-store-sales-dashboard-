@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that turns raw gift store orders into clear insights on sales, customers, products and delivery.
 
-![Dashboard Preview](dashboard.png)
+[![Dashboard Preview](dashboard.png)](https://github.com/Syed-Auliya/online-gift-store-sales-dashboard-/blob/main/Screenshots/Dashboard.png)
 
 ## 📌 Objective
 
