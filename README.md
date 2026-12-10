@@ -2,7 +2,8 @@
 
 An interactive Excel dashboard that turns raw gift store orders into clear insights on sales, customers, products and delivery.
 
-C:\Users\syeda\Downloads\Online gift store.png
+<img width="1920" height="926" alt="Online gift store" src="https://github.com/user-attachments/assets/cbabbd1a-ea6b-4768-819c-e7388f4e966f" />
+
 
 ## 📌 Objective
 
